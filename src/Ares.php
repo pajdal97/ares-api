@@ -16,7 +16,7 @@ class Ares
     /**
      * @return bool|string
      */
-    private function sendRequest()
+    protected function sendRequest()
     {
         return @file_get_contents(self::BASE_URL . $this->ic);
     }
