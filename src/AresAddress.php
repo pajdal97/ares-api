@@ -34,7 +34,7 @@ class AresAddress
     public function getCity() {
         $city = strval($this->data->N);
 
-        if (!empty($this->data->NCO) && $this->data->NCO != $this->data->N) {
+        if (!empty($this->data->NCO) && strval($this->data->NCO) != strval($this->data->N)) {
             $city .= ' - ' . $this->data->NCO;
         }
 
